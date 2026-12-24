@@ -25,7 +25,7 @@
 
 ---
 
-## Struktur Proyek
+## Struktur Asli Proyek
 
 ```text
 Nexora-Portal/
