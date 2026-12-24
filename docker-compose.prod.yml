@@ -1,0 +1,68 @@
+# Production stack Nexora Portal (Reserve 1 GB RAM: 512 MB app + 256 MB DB)
+# Usage: docker compose -f docker-compose.prod.yml pull && docker compose -f docker-compose.prod.yml up -d
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    mem_limit: 256m
+    command:
+      - postgres
+      - -c
+      - shared_buffers=64MB
+      - -c
+      - work_mem=2MB
+      - -c
+      - maintenance_work_mem=32MB
+      - -c
+      - max_connections=20
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+    networks:
+      - internal
+
+  app:
+    image: ${APP_IMAGE:-ghcr.io/althaf671/nexora-portal:latest}
+    restart: unless-stopped
+    mem_limit: 1g
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8088}:8080"
+    env_file:
+      - .env
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Default: Host=db;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
+      DOTNET_gcServer: "0"
+      DOTNET_GCHeapHardLimit: "0x28000000"
+      DOTNET_EnableDiagnostics: "0"
+      DataProtection__ApplicationName: ${DataProtection__ApplicationName:-Nexora-Portal}
+      DataProtection__KeysDirectory: /app/keys
+    volumes:
+      - dpkeys:/app/keys
+      - ${WP_THEMES_PATH:-/root/nexora/wp-themes}:/var/www/html/wp-content/themes
+      - ${WP_CSV_OUT_PATH:-./scripts-wp/csv/out}:/app/csv/out:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - internal
+
+networks:
+  internal:
+    driver: bridge
+
+volumes:
+  pgdata:
+  dpkeys:

@@ -1,0 +1,76 @@
+PROPRIETARY SOURCE-AVAILABLE LICENSE (READ-ONLY / ANALYSIS ONLY)
+Copyright (c) 2026 Muhammad Althaf Mulya — Nexora Portal. All Rights Reserved.
+
+================================================================================
+1. IZIN TERBATAS (LIMITED GRANT — ANALYSIS ONLY)
+================================================================================
+Pemegang Hak Cipta memberikan izin terbatas, tidak eksklusif, tidak dapat
+dipindahtangankan, dan dapat dicabut sewaktu-waktu HANYA untuk:
+  a. Melakukan clone atau mengunduh salinan repositori ini ke perangkat pribadi;
+  b. Membaca, meninjau, dan menganalisis kode sumber untuk tujuan pembelajaran
+     pribadi, evaluasi akademik, atau tinjauan teknis semata.
+
+Izin ini TIDAK memberikan hak kepemilikan, hak guna komersial, ataupun lisensi
+open-source dalam bentuk apa pun.
+
+================================================================================
+2. LARANGAN KERAS (STRICT PROHIBITIONS)
+================================================================================
+Tanpa izin tertulis terlebih dahulu dari Pemegang Hak Cipta, setiap pihak
+DILARANG KERAS untuk:
+  a. Mendistribusikan ulang, menerbitkan kembali, mengunggah ulang (re-upload),
+     membuat mirror publik, atau mensublisensikan sebagian maupun seluruh kode
+     sumber, aset, desain, dokumentasi, atau hasil kompilasi (binary/Docker image);
+  b. Memodifikasi, mengadaptasi, membuat karya turunan (derivative works), atau
+     menggunakan ulang komponen/modul dari proyek ini ke dalam proyek lain;
+  c. Menggunakan perangkat lunak ini untuk tujuan komersial, layanan SaaS,
+     deployment produksi, penggunaan internal organisasi/instansi/perusahaan,
+     maupun monetisasi dalam bentuk apa pun;
+  d. Menghapus, menyamarkan, atau mengubah pemberitahuan hak cipta, merek,
+     atau berkas LISENSI ini.
+
+================================================================================
+3. DASAR HUKUM & SANKSI (GOVERNING LAW & LEGAL CONSEQUENCES)
+================================================================================
+Perangkat lunak ini merupakan karya cipta program komputer yang dilindungi
+sepenuhnya oleh hukum Negara Republik Indonesia serta perjanjian internasional:
+
+  1. Undang-Undang Republik Indonesia Nomor 28 Tahun 2014 tentang Hak Cipta
+     (UU Hak Cipta):
+     - Pasal 40 ayat (1) huruf s: Program Komputer dilindungi sebagai Ciptaan.
+     - Pasal 9 ayat (3): Setiap orang yang tanpa izin Pencipta atau Pemegang
+       Hak Cipta dilarang melakukan Penggandaan dan/atau Penggunaan Secara
+       Komersial Ciptaan.
+     - Pasal 113 ayat (2), (3), dan (4): Pelanggaran hak ekonomi Pemegang Hak
+       Cipta tanpa izin dapat dikenai sanksi pidana penjara hingga 3 sampai
+       10 tahun dan/atau pidana denda hingga Rp500.000.000,- sampai
+       Rp4.000.000.000,- (empat miliar rupiah), selain tuntutan ganti rugi
+       perdata.
+
+  2. Undang-Undang Nomor 11 Tahun 2008 sebagaimana telah diubah dengan
+     UU Nomor 19 Tahun 2016 dan UU Nomor 1 Tahun 2024 tentang Informasi dan
+     Transaksi Elektronik (UU ITE):
+     - Pasal 25: Informasi Elektronik dan/atau Dokumen Elektronik yang disusun
+       menjadi karya intelektual, situs internet, dan karya intelektual yang
+       ada di dalamnya dilindungi sebagai Hak Kekayaan Intelektual berdasarkan
+       ketentuan peraturan perundang-undangan.
+
+  3. Perlindungan Internasional:
+     - Berne Convention for the Protection of Literary and Artistic Works
+     - WIPO Copyright Treaty (WCT) & TRIPS Agreement (WTO)
+     Setiap pelanggaran lintas yurisdiksi dapat diproses melalui mekanisme
+     DMCA Takedown, penegakan hak cipta internasional, serta gugatan hukum
+     di yurisdiksi terkait.
+
+================================================================================
+4. PENOLAKAN JAMINAN (DISCLAIMER OF WARRANTY)
+================================================================================
+PERANGKAT LUNAK INI DISEDIAKAN "SEBAGAIMANA ADANYA" (AS IS), TANPA JAMINAN
+APA PUN, BAIK TERSURAT MAUPUN TERSIRAT. PEMEGANG HAK CIPTA TIDAK BERTANGGUNG
+JAWAB ATAS KERUGIAN APA PUN YANG TIMBUL DARI PENGAKSESAN ATAU ANALISIS KODE INI.
+
+================================================================================
+5. KONTAK PERIZINAN
+================================================================================
+Untuk permintaan lisensi komersial, kerja sama, atau izin tertulis lainnya,
+hubungi Pemegang Hak Cipta secara langsung melalui repositori resmi Nexora Portal.
